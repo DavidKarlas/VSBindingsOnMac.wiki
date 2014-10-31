@@ -1,5 +1,3 @@
-## What is this?
-
 ### This is guide about _"How to "pimp" your Mac keyboard with [Karabiner](https://pqrs.org/osx/karabiner/) to be like Windows"_ and how to install VSBindingsOnMac Add-In in Xamarin Studio so you can have "same"(report issue if you find something that doesn't work) keybindings in Xamarin Studio as in Visual Studio.
 
 So few months ago I switch to Mac for my daily work. I couldn't stand combination for Copy/Paste Cmd+C/Cmd-V. It was too close and I felt like I will hurt my hand eventually. Plus I didn't want to confuse my muscle memory when switching between Mac and Windows.
