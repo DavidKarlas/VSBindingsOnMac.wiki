@@ -33,6 +33,6 @@ Today I'm very happy with results. I never think about keyboard when switching b
 
 There are two problems that I'm aware inside Xamarin Studio which I might solve if there will be enough interest into this solution/AddIn:
 * Alt(ex-Cmd) for text block select doesn't work(when you want to select column(s) of text over multiple lines).
-* Alt(ex-CmD) + hover of type doesn't display Namespace and Assembly of hovered type.
+* Alt(ex-CmD) + hover over type doesn't display Namespace and Assembly of hovered type.
 
 For both of this problems workaround is simple... Use WindowsKey(ex-Alt).
