@@ -1,3 +1,4 @@
+First
 
 To do this I installed Karabiner and set following configuration:
 ![image](https://cloud.githubusercontent.com/assets/774791/4858671/6a966512-60e1-11e4-8829-33568d0cc579.png)
@@ -16,3 +17,36 @@ To do this I installed Karabiner and set following configuration:
 This Karabinder command is defined inside my [private.xml](https://pqrs.org/osx/karabiner/xml.html.en) which has commands which are not part of Karabinder(hence name private.xml) this has following functionalities:
 * Alt(ex-Cmd)+Tab and Alt(ex-Cmd)+Shift+Tab is used to selecting running applications(same as Windows Alt+Tab).
 * Pressing only WindowsKey(ex-Alt) invokes F18 key which I use to bind "Show Launchpad". This is same like Windows 8 Start screen, where I can start application by clicking icons or just type "Term" for Terminal or any other application.
+
+
+```xml
+<?xml version="1.0"?>
+<root>
+    <item>
+        <name>David Internal</name>
+        <identifier>private.command_david_internal</identifier>
+        
+        <autogen>
+            __KeyToKey__
+            KeyCode::TAB, MODIFIERFLAG_EITHER_LEFT_OR_RIGHT_COMMAND,
+            KeyCode::TAB, MODIFIERFLAG_EITHER_LEFT_OR_RIGHT_CONTROL,
+        </autogen>
+        <autogen>
+            __KeyToKey__
+            KeyCode::TAB, MODIFIERFLAG_EITHER_LEFT_OR_RIGHT_CONTROL,
+            KeyCode::TAB, MODIFIERFLAG_EITHER_LEFT_OR_RIGHT_COMMAND,
+        </autogen>
+        <autogen>__KeyToKey__ KeyCode::SHIFT_L, KeyCode::VK_LAZY_SHIFT_L</autogen>
+        <autogen>__KeyToKey__ KeyCode::SHIFT_R, KeyCode::VK_LAZY_SHIFT_R</autogen>
+        <autogen>
+            __KeyOverlaidModifier__
+            <!-- from -->
+            KeyCode::OPTION_L,
+            <!-- to -->
+            KeyCode::OPTION_L,
+            <!-- alone -->
+            KeyCode::F18,
+        </autogen>
+    </item>
+</root>
+```
