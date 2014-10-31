@@ -11,3 +11,7 @@ First I tried with Mac built-in Modifiers mapping Cmd with Control and vice vers
 
 I searched for solution and found [Karabiner](https://pqrs.org/osx/karabiner/). So first what I did is map all modifiers to be like Windows.
 ![image](https://cloud.githubusercontent.com/assets/774791/4858616/987b6de8-60e0-11e4-8f15-8b126d79a1d8.png)
+
+## Do you want to try this?
+
+Good lets start here: [Setting Karabinder](setting-karabinder)
