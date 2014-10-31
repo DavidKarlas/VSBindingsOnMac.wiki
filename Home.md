@@ -32,7 +32,7 @@ This might look like very simplistic mapping but when you setup everything you w
 Today I'm very happy with results. I never think about keyboard when switching between Mac and Windows.
 
 There are two problems that I'm aware inside Xamarin Studio which I might solve if there will be enough interest into this solution/AddIn:
-* Alt(ex-Cmd) for text block select doesn't work(when you want to select column of text over multiple lines).
+* Alt(ex-Cmd) for text block select doesn't work(when you want to select column(s) of text over multiple lines).
 * Alt(ex-CmD) + hover of type doesn't display Namespace and Assembly of hovered type.
 
 For both of this problems workaround is simple... Use WindowsKey(ex-Alt).
