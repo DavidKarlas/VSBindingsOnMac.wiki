@@ -2,8 +2,8 @@
  1. **[How to "pimp" your Mac keyboard](setting-karabinder) with [Karabiner](https://pqrs.org/osx/karabiner/) to be like Windows keyboard**
  2. **[How to install VSBindingsOnMac Add-In](setting-addin) in Xamarin Studio so you can have same keybindings in Xamarin Studio(on Mac) as in Visual Studio.**(report issues in this repository if you find any)
 
-So few months ago I switched to Mac for my daily work and instantly knew I have to find solution for my keyboard and bindings and here are reasons why:
-* I almost broke my fingers trying to use Cmd+C and Cmd+V
+So few months ago I switched to Mac for my daily work and instantly knew I have to find solution for my keyboard/bindings and here are reasons why:
+* I almost broke my fingers trying to use Cmd+C and Cmd+V(I should probably learn to use thumb :))
 * I didn't want to confuse my muscle memory when switching between Mac and Windows.
 * I didn't want to learn all XCode-like keybindings(or whatever is XS default on Mac)... I'm way to addicted to F5.
 * I want my most bottom-left key to be Ctrl and not Fn(I use Fn just to adjust sound volume/screen brightness)
